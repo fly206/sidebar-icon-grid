@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Sidebar icon grid",
+    "description": "Shows the expanded sidebar's global panels as an icon-only grid whose column count follows the sidebar width, with tooltips and corner badges.",
+    "detail": "docs/DETAIL.md"
+  }
+}

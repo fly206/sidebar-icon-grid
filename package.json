@@ -1,0 +1,56 @@
+{
+  "name": "@fly206/sidebar-icon-grid",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shows the expanded sidebar's global panels as a width-driven icon grid with corner badges and portal tooltips.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1 || ^0.4.0-alpha.1"
+  },
+  "license": "MIT",
+  "author": "fly206",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fly206/sidebar-icon-grid.git"
+  },
+  "homepage": "https://github.com/fly206/sidebar-icon-grid#readme",
+  "main": "./index.js",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "sidebar",
+    "ui",
+    "theme",
+    "layout"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

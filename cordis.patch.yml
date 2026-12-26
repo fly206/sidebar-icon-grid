@@ -1,0 +1,4 @@
+# Shows the expanded sidebar's global panel entries as a compact icon grid.
+- insert:
+    - id: sidebar-icon-grid
+      name: '@fly206/sidebar-icon-grid'
